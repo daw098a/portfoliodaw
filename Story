@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visual Storyteller Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f0f0f;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+    section {
+      min-height: 100vh;
+      padding: 80px 10%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    h1, h2 {
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    h1 { font-size: 3rem; }
+    h2 { font-size: 2rem; margin-bottom: 20px; }
+    p { color: #cfcfcf; max-width: 600px; }
+
+    .accent { color: #ff5252; }
+
+    /* HERO */
+    .hero p { margin-top: 20px; font-size: 1.1rem; }
+
+    /* CHAPTER */
+    .chapter span {
+      font-size: 0.9rem;
+      letter-spacing: 2px;
+      color: #777;
+    }
+
+    /* GRID */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 12px;
+      transition: transform 0.3s ease;
+    }
+    .card:hover { transform: translateY(-5px); }
+
+    /* SHORT FORM */
+    .shorts {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      margin-top: 30px;
+    }
+    .short {
+      min-width: 180px;
+      height: 320px;
+      background: #222;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #777;
+      font-size: 0.9rem;
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 60px 10%;
+      text-align: center;
+      background: #0a0a0a;
+    }
+    footer a {
+      color: #ff5252;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO / HOOK -->
+  <section class="hero">
+    <h1>Membuat <span class="accent">Cerita</span> Lewat Visual</h1>
+    <p>
+      Saya adalah video editor dan visual storyteller yang mengolah cerita menjadi
+      video panjang dan versi pendek yang tetap kuat secara narasi.
+    </p>
+  </section>
+
+  <!-- CHAPTER 01 -->
+  <section class="chapter">
+    <span>CHAPTER 01</span>
+    <h2>Long Form Storytelling</h2>
+    <p>
+      Video YouTube dengan fokus emosi, alur cerita, dan pacing yang membuat penonton
+      bertahan sampai akhir.
+    </p>
+
+    <div class="grid">
+      <div class="card">Project Story 01</div>
+      <div class="card">Project Story 02</div>
+      <div class="card">Project Story 03</div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 02 -->
+  <section class="chapter">
+    <span>CHAPTER 02</span>
+    <h2>Short Form Editing</h2>
+    <p>
+      Cerita pendek untuk Shorts, Reels, dan TikTok. Fokus pada hook, ritme cepat,
+      dan impact dalam hitungan detik.
+    </p>
+
+    <div class="shorts">
+      <div class="short">Short 01</div>
+      <div class="short">Short 02</div>
+      <div class="short">Short 03</div>
+      <div class="short">Short 04</div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 03 -->
+  <section class="chapter">
+    <span>CHAPTER 03</span>
+    <h2>Visual Support</h2>
+    <p>
+      Desain grafis sebagai pendukung cerita — thumbnail, layout, dan visual
+      yang memperkuat pesan video.
+    </p>
+
+    <div class="grid">
+      <div class="card">Thumbnail Design</div>
+      <div class="card">Visual Branding</div>
+      <div class="card">Graphic Asset</div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 04 -->
+  <section class="chapter">
+    <span>CHAPTER 04</span>
+    <h2>How I Build a Story</h2>
+    <p>
+      Mulai dari ide, menyusun alur, editing, hingga adaptasi ke format short.
+      Cerita selalu jadi fokus utama.
+    </p>
+  </section>
+
+  <!-- ENDING -->
+  <footer>
+    <h2>Let’s Tell a Story</h2>
+    <p style="margin: 20px auto;">Tertarik bekerja sama atau ngobrol soal ide?</p>
+    <div>
+      <a href="#">YouTube</a>
+      <a href="#">Instagram</a>
+      <a href="mailto:email@kamu.com">Email</a>
+    </div>
+  </footer>
+
+</body>
+</html>
